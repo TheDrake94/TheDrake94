@@ -18,6 +18,7 @@
 **Software Architect** | **Data Engineer | Data Scientist**  
 📍 Italy · 🌍 Open to remote opportunities
 
+job@fabriziobrancato.com
 ---
 
 ## 🧠 About Me
