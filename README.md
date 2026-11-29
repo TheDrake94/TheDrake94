@@ -1,8 +1,13 @@
 <div align="center">
 
 <a href="https://www.fabriziobrancato.com">
-  <img src="github-banner.png" width="100%" alt="Fabrizio Brancato — Digital Transformation · Data, AI & Software Architect"/>
+  <img src="github-banner.svg" width="100%" alt="Fabrizio Brancato — Digital Transformation · Data, AI & Software Architect"/>
 </a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-typing-dark.svg"/>
+  <img src="github-typing-light.svg" width="100%" alt="Software Architecture · Artificial Intelligence · Data Engineering · Digital Transformation"/>
+</picture>
 
 </div>
 
