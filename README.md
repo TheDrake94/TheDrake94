@@ -24,9 +24,9 @@ I design systems that connect software, data and artificial intelligence, and I 
 
 ## What I do
 
-| Software | Artificial Intelligence | Data |
-|---|---|---|
-| Microservices and event-driven architectures, REST APIs, CI/CD and infrastructure as code | LLM applications, RAG, AI agents and multi-agent systems, deep learning models trained and served in production | Batch and streaming pipelines, data lakes and warehouses, governance and observability |
+- **Software** — microservices and event-driven architectures, REST APIs, CI/CD and infrastructure as code
+- **Artificial Intelligence** — LLM applications, RAG, AI agents and multi-agent systems, deep learning models trained and served in production
+- **Data** — batch and streaming pipelines, data lakes and warehouses, governance and observability
 
 **Current focus**
 
@@ -40,67 +40,34 @@ I design systems that connect software, data and artificial intelligence, and I 
 
 Personal projects and research from FB LAB, my lab.
 
-| Project | What it is | Stack |
-|---|---|---|
-| [DataVerse](https://github.com/TheDrake94/DataVerse) | Document intelligence and knowledge-graph platform with agentic workflows | FastAPI, ChromaDB, Neo4j, LangGraph |
-| [DataForge](https://github.com/TheDrake94/DataForge) | Monitoring and management of Airflow ETL pipelines | Plotly Dash, Airflow 3, MinIO, Grafana |
-| [DataGate](https://github.com/TheDrake94/DataGate) | Governance layer for controlled, audited access to internal databases | FastAPI, SQLAlchemy, PostgreSQL, JWT |
-| [Project Mayhem](https://github.com/TheDrake94/Mayhem) | Crypto forecasting and live-trading research platform | FastAPI, LSTM + MSTL, Coinbase Advanced Trade |
+- **[DataForge](https://github.com/TheDrake94/DataForge)** — monitoring and management of Airflow ETL pipelines from a single UI.<br/>
+  <sub>Plotly Dash · Airflow 3 · MinIO · Grafana · Docker</sub>
+- **[DataVerse](https://github.com/TheDrake94/DataVerse)** — document intelligence and knowledge-graph platform. Foundation released; vector search, graph and agentic workflows on the roadmap.<br/>
+  <sub>FastAPI · PostgreSQL · SQLAlchemy · Redis · Docker</sub>
+- **[DataGate](https://github.com/TheDrake94/DataGate)** — governance layer for controlled, audited access to internal databases.<br/>
+  <sub>FastAPI · SQLAlchemy · PostgreSQL · JWT</sub>
+- **[Project Mayhem](https://github.com/TheDrake94/Mayhem)** — crypto forecasting and live-trading research platform.<br/>
+  <sub>FastAPI · LSTM + MSTL · Coinbase Advanced Trade</sub>
 
 ---
 
 ## Tech stack
 
-**Languages**
+What I build with most.
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" width="36" alt="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" width="36" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="36" alt="C#"/>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/FBF8F2"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="36" alt="Rust"/></picture>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="36" alt="R"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="36" alt="PHP"/>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gnubash/FBF8F2"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="36" alt="Bash"/></picture>
-</p>
-
-**AI and machine learning**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="36" alt="PyTorch"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="36" alt="TensorFlow"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="36" alt="scikit-learn"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="36" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="36" alt="pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="36" alt="Jupyter"/>
-</p>
-
-**Data engineering and streaming**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" width="36" alt="Apache Spark"/>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/apachekafka/FBF8F2"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" width="36" alt="Apache Kafka"/></picture>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" width="36" alt="Apache Airflow"/>
-</p>
-
-**Cloud and DevOps**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="36" alt="AWS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="36" alt="Azure"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg" width="36" alt="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" width="36" alt="Kubernetes"/>
-</p>
-
-**Databases**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="36" alt="PostgreSQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="36" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="36" alt="MongoDB"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="36" alt="Redis"/>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/influxdb/FBF8F2"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/influxdb/influxdb-original.svg" width="36" alt="InfluxDB"/></picture>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" alt="Python" title="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" width="36" alt="TypeScript" title="TypeScript"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gnubash/FBF8F2"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="36" alt="Bash" title="Bash"/></picture>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="36" alt="FastAPI" title="FastAPI"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="36" alt="PyTorch" title="PyTorch"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="36" alt="scikit-learn" title="scikit-learn"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/FBF8F2"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="36" alt="pandas" title="pandas"/></picture>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apacheairflow/apacheairflow-original.svg" width="36" alt="Apache Airflow" title="Apache Airflow"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg" width="36" alt="Docker" title="Docker"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="36" alt="PostgreSQL" title="PostgreSQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="36" alt="Redis" title="Redis"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" width="36" alt="Grafana" title="Grafana"/>
 </p>
 
 ---
