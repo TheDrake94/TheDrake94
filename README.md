@@ -8,7 +8,7 @@
 
 ## Hi, I'm Fabrizio Brancato
 
-**Digital Transformation · Data, AI & Software Architect**
+**Digital Transformation · Data, AI & Software Architect**<br/>
 Italy · Open to remote opportunities
 
 I design systems that connect software, data and artificial intelligence, and I stay hands-on from the architecture to the code that runs in production.
@@ -82,7 +82,7 @@ Personal projects and research from FB LAB, my lab.
 **Cloud and DevOps**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" alt="AWS"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="36" alt="AWS"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="36" alt="Azure"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg" width="36" alt="Docker"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" width="36" alt="Kubernetes"/>
